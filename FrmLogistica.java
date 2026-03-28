@@ -43,7 +43,7 @@ public class FrmLogistica extends JFrame {
         setDefaultCloseOperation(WindowConstants.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
 
-        // ── Toolbar con íconos ────────────────────────────────────────────────
+        
         JToolBar tb = new JToolBar();
 
         JButton btnGuardar = new JButton();
@@ -66,7 +66,7 @@ public class FrmLogistica extends JFrame {
         });
         tb.add(btnRetirar);
 
-        // ── Panel formulario ──────────────────────────────────────────────────
+        
         JPanel pnlFormulario = new JPanel();
         pnlFormulario.setPreferredSize(new Dimension(pnlFormulario.getWidth(), 90));
         pnlFormulario.setMaximumSize(new Dimension(Integer.MAX_VALUE, 90));
@@ -122,7 +122,7 @@ public class FrmLogistica extends JFrame {
         });
         pnlFormulario.add(btnCancelar);
 
-        // ── Tabla ─────────────────────────────────────────────────────────────
+        
         String[] columnas = {"Tipo", "Código", "Cliente", "Peso", "Distancia", "Costo"};
         tableModel = new DefaultTableModel(columnas, 0) {
             public boolean isCellEditable(int fila, int columna) {
@@ -159,7 +159,7 @@ public class FrmLogistica extends JFrame {
         JScrollPane scrollTabla = new JScrollPane(tabla);
         scrollTabla.setBorder(BorderFactory.createLineBorder(Color.LIGHT_GRAY));
 
-        // ── Panel central ─────────────────────────────────────────────────────
+        
         JPanel pnlCentro = new JPanel(new BorderLayout(6, 6));
         pnlCentro.setBackground(Color.WHITE);
         pnlCentro.setBorder(BorderFactory.createEmptyBorder(6, 10, 6, 10));
